@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulang Tahun Najma Adeeva Assalwa - 2 Tahun</title>
+    <meta name="description" content="Undangan Digital Ulang Tahun Najma Adeeva Assalwa ke-2">
+    
+    <!-- Fonts: Pacifico (Judul) & Quicksand (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Musik Latar (Ganti src dengan file musik Anda di assets/music/) -->
+    <!-- Menggunakan placeholder audio agar bisa langsung dicoba -->
+    <audio id="bg-music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <!-- Tombol Kontrol Musik (Muncul setelah buka undangan) -->
+    <button id="music-control" class="music-btn hidden">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+    <!-- OVERLAY / COVER -->
+    <section id="opening" class="opening-section">
+        <!-- Background Elements -->
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="sparkle sparkle-1"></div>
+        <div class="sparkle sparkle-2"></div>
+        <div class="sparkle sparkle-3"></div>
+
+        <div class="opening-content">
+            <p class="top-title">The Birthday Party</p>
+            <h1 class="main-name">Najma Adeeva Assalwa</h1>
+            <div class="age-badge">
+                <span>2 Years Old</span>
+            </div>
+            <button id="open-btn" class="btn-open">
+                <i class="fa-solid fa-envelope-open-text"></i> Buka Undangan
+            </button>
+        </div>
+    </section>
+
+    <!-- KONTEN UTAMA (Awalnya tersembunyi) -->
+    <main id="main-content" class="main-hidden">
+        
+        <!-- Header / Hero Kecil -->
+        <header class="hero-header">
+            <div class="floating-icon unicorn-icon"><i class="fa-solid fa-horse-head"></i></div>
+            <h2 class="hero-title">Let's Celebrate!</h2>
+            <p class="hero-subtitle">Spesial untuk hari kelahiran Najma</p>
+        </header>
+
+        <!-- Teks Undangan -->
+        <section class="invitation-text">
+            <div class="glass-card">
+                <p>Assalamu’alaikum Warahmatullahi Wabarakatuh,</p>
+                <p>Dengan penuh kebahagiaan, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dalam pesta ulang tahun putri kecil kami yang kecil:</p>
+                <h3 class="highlight-name">Najma Adeeva Assalwa</h3>
+                <p>Tak terasa waktu berlalu, kini Najma tumbuh menjadi gadis kecil yang ceria. Harapan kami, doa dan kehadiran Anda menjadi kado terindah untuknya.</p>
+            </div>
+        </section>
+
+        <!-- Informasi Acara -->
+        <section class="event-info">
+            <div class="card-item fade-in-up">
+                <div class="icon-box pink"><i class="fa-regular fa-calendar-check"></i></div>
+                <h3>Sabtu, 25 Mei 2024</h3>
+                <p>Pukul 10:00 WIB - Selesai</p>
+            </div>
+            
+            <div class="card-item fade-in-up" style="animation-delay: 0.2s;">
+                <div class="icon-box blue"><i class="fa-solid fa-map-location-dot"></i></div>
+                <h3>Lokasi Acara</h3>
+                <p>Grand Ballroom Hotel Unicorn</p>
+                <p>Jl. Pelangi Indah No. 7, Kota Impian</p>
+                <a href="#" class="btn-maps">Lihat di Google Maps <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="card-item fade-in-up" style="animation-delay: 0.4s;">
+                <div class="icon-box purple"><i class="fa-solid fa-gift"></i></div>
+                <h3>Dresscode</h3>
+                <p>Pastel Colors (Pink / Blue / White)</p>
+            </div>
+        </section>
+
+        <!-- Galeri Foto -->
+        <section class="gallery-section">
+            <h2 class="section-title">Galeri Manis</h2>
+            <div class="gallery-slider" id="gallery">
+                <!-- Placeholder images (Ganti src dengan foto asli Najma) -->
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/seed/najma1/400/400" alt="Najma 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/seed/najma2/400/400" alt="Najma 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/seed/najma3/400/400" alt="Najma 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/seed/najma4/400/400" alt="Najma 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/seed/najma5/400/400" alt="Najma 5">
+                </div>
+            </div>
+        </section>
+
+        <!-- Ucapan Terima Kasih -->
+        <section class="closing">
+            <div class="closing-content">
+                <h2>Terima Kasih</h2>
+                <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+                <div class="family-name">
+                    <p>Keluarga Besar</p>
+                    <h3>Bapak & Ibu Assalwa</h3>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2024 Created with Love for Najma</p>
+        </footer>
+
+    </main>
+
+    <!-- JS Eksternal -->
+    <script src="js/script.js"></script>
+</body>
+</html>
